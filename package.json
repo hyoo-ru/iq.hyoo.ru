@@ -1,6 +1,6 @@
 {
   "name": "hyoo_iq",
-  "version": "0.0.20261230144706",
+  "version": "0.0.20261231145822",
   "exports": {
     "node": {
       "import": "./node.mjs",
